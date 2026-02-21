@@ -1,0 +1,930 @@
+[2025-12-22 00:37:01 DEBUG Log:31] Load part thành công (2042)
+[2025-12-22 00:37:01 DEBUG Log:31] Load map template thành công (161)
+[2025-12-22 00:37:01 DEBUG Log:31] Load skill thành công (3)
+[2025-12-22 00:37:01 DEBUG Log:31] Load head avatar thành công (351)
+[2025-12-22 00:37:01 DEBUG Log:31] Load flag bag thành công (112)
+[2025-12-22 00:37:01 DEBUG Log:31] Load cải trang thành công (361)
+[2025-12-22 00:37:01 DEBUG Log:31] Load intrinsic thành công (26)
+[2025-12-22 00:37:01 DEBUG Log:31] Load task thành công (33)
+[2025-12-22 00:37:01 DEBUG Log:31] Load side task thành công (59)
+[2025-12-22 00:37:01 DEBUG Log:31] Load map item template thành công (2154)
+[2025-12-22 00:37:01 DEBUG Log:31] Load map item option template thành công (255)
+[2025-12-22 00:37:01 DEBUG Log:31] Load shop thành công (22)
+[2025-12-22 00:37:01 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2025-12-22 00:37:01 DEBUG Log:31] Load reward lucky round thành công (82)
+[2025-12-22 00:37:01 DEBUG Log:31] Load mob template thành công (84)
+[2025-12-22 00:37:01 DEBUG Log:31] Load npc template thành công (80)
+[2025-12-22 00:37:02 DEBUG Log:31] Init map thành công!
+[2025-12-22 00:37:02 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2025-12-22 00:37:02 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2025-12-22 00:37:02 DEBUG Log:22] Tổng thời gian load database: 1977(ms)
+[2025-12-22 00:37:02 DEBUG Log:22] Thread: 180
+[2026-01-01 01:54:20 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 01:54:20 DEBUG Log:31] Load map template thành công (161)
+[2026-01-01 01:54:20 DEBUG Log:31] Load skill thành công (3)
+[2026-01-01 01:54:20 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 01:54:20 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 01:54:20 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 01:54:20 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 01:54:20 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 01:54:20 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 01:54:20 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 01:54:20 DEBUG Log:31] Load map item option template thành công (255)
+[2026-01-01 01:54:20 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 01:54:20 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 01:54:20 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 01:54:20 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 01:54:20 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 01:54:21 DEBUG Log:31] Init map thành công!
+[2026-01-01 01:54:21 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 01:54:21 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 01:54:21 DEBUG Log:22] Tổng thời gian load database: 908(ms)
+[2026-01-01 01:54:21 DEBUG Log:22] Thread: 180
+[2026-01-01 01:55:13 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 01:55:13 DEBUG Log:31] Load map template thành công (161)
+[2026-01-01 01:55:13 DEBUG Log:31] Load skill thành công (3)
+[2026-01-01 01:55:13 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 01:55:13 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 01:55:13 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 01:55:13 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 01:55:13 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 01:55:13 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 01:55:13 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 01:55:13 DEBUG Log:31] Load map item option template thành công (255)
+[2026-01-01 01:55:13 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 01:55:13 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 01:55:13 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 01:55:13 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 01:55:13 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 01:55:14 DEBUG Log:31] Init map thành công!
+[2026-01-01 01:55:14 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 01:55:14 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 01:55:14 DEBUG Log:22] Tổng thời gian load database: 930(ms)
+[2026-01-01 01:55:14 DEBUG Log:22] Thread: 180
+[2026-01-01 01:57:58 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 01:57:58 DEBUG Log:31] Load map template thành công (161)
+[2026-01-01 01:57:58 DEBUG Log:31] Load skill thành công (3)
+[2026-01-01 01:57:58 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 01:57:58 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 01:57:58 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 01:57:58 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 01:57:58 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 01:57:58 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 01:57:58 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 01:57:58 DEBUG Log:31] Load map item option template thành công (255)
+[2026-01-01 01:57:58 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 01:57:58 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 01:57:58 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 01:57:58 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 01:57:58 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 01:57:59 DEBUG Log:31] Init map thành công!
+[2026-01-01 01:57:59 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 01:57:59 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 01:57:59 DEBUG Log:22] Tổng thời gian load database: 891(ms)
+[2026-01-01 01:57:59 DEBUG Log:22] Thread: 180
+[2026-01-01 02:02:39 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 02:02:39 DEBUG Log:31] Load map template thành công (163)
+[2026-01-01 02:02:39 DEBUG Log:31] Load skill thành công (4)
+[2026-01-01 02:02:39 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 02:02:39 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 02:02:39 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 02:02:39 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 02:02:39 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 02:02:39 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 02:02:39 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 02:02:39 DEBUG Log:31] Load map item option template thành công (251)
+[2026-01-01 02:02:39 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 02:02:39 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 02:02:39 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 02:02:39 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 02:02:39 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 02:02:39 DEBUG Log:31] Init map thành công!
+[2026-01-01 02:02:39 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 02:02:39 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 02:02:39 DEBUG Log:22] Tổng thời gian load database: 905(ms)
+[2026-01-01 02:02:39 DEBUG Log:22] Thread: 183
+[2026-01-01 02:08:42 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 02:08:42 DEBUG Log:31] Load map template thành công (163)
+[2026-01-01 02:08:42 DEBUG Log:31] Load skill thành công (4)
+[2026-01-01 02:08:42 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 02:08:42 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 02:08:42 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 02:08:42 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 02:08:42 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 02:08:42 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 02:08:42 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 02:08:42 DEBUG Log:31] Load map item option template thành công (251)
+[2026-01-01 02:08:42 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 02:08:42 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 02:08:42 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 02:08:42 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 02:08:42 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 02:08:42 DEBUG Log:31] Init map thành công!
+[2026-01-01 02:08:42 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 02:08:42 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 02:08:42 DEBUG Log:22] Tổng thời gian load database: 878(ms)
+[2026-01-01 02:08:42 DEBUG Log:22] Thread: 182
+[2026-01-01 10:27:19 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 10:27:20 DEBUG Log:31] Load map template thành công (163)
+[2026-01-01 10:27:20 DEBUG Log:31] Load skill thành công (4)
+[2026-01-01 10:27:20 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 10:27:20 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 10:27:20 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 10:27:20 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 10:27:20 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 10:27:20 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 10:27:20 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 10:27:20 DEBUG Log:31] Load map item option template thành công (251)
+[2026-01-01 10:27:20 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 10:27:20 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 10:27:20 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 10:27:20 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 10:27:20 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 10:27:20 DEBUG Log:31] Init map thành công!
+[2026-01-01 10:27:20 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 10:27:20 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 10:27:20 DEBUG Log:22] Tổng thời gian load database: 1079(ms)
+[2026-01-01 10:27:20 DEBUG Log:22] Thread: 182
+[2026-01-01 10:40:10 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 10:40:10 DEBUG Log:31] Load map template thành công (163)
+[2026-01-01 10:40:10 DEBUG Log:31] Load skill thành công (4)
+[2026-01-01 10:40:10 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 10:40:10 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 10:40:10 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 10:40:10 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 10:40:10 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 10:40:10 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 10:40:10 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 10:40:10 DEBUG Log:31] Load map item option template thành công (251)
+[2026-01-01 10:40:10 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 10:40:10 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 10:40:10 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 10:40:10 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 10:40:10 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 10:40:11 DEBUG Log:31] Init map thành công!
+[2026-01-01 10:40:11 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 10:40:11 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 10:40:11 DEBUG Log:22] Tổng thời gian load database: 853(ms)
+[2026-01-01 10:40:11 DEBUG Log:22] Thread: 182
+[2026-01-01 11:08:00 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 11:08:00 DEBUG Log:31] Load map template thành công (163)
+[2026-01-01 11:08:00 DEBUG Log:31] Load skill thành công (4)
+[2026-01-01 11:08:00 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 11:08:00 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 11:08:00 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 11:08:00 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 11:08:00 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 11:08:00 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 11:08:00 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 11:08:00 DEBUG Log:31] Load map item option template thành công (251)
+[2026-01-01 11:08:00 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 11:08:00 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 11:08:00 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 11:08:00 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 11:08:00 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 11:08:00 DEBUG Log:31] Init map thành công!
+[2026-01-01 11:08:00 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 11:08:00 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 11:08:00 DEBUG Log:22] Tổng thời gian load database: 951(ms)
+[2026-01-01 11:08:00 DEBUG Log:22] Thread: 182
+[2026-01-01 11:18:13 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 11:18:14 DEBUG Log:31] Load map template thành công (163)
+[2026-01-01 11:18:14 DEBUG Log:31] Load skill thành công (4)
+[2026-01-01 11:18:14 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 11:18:14 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 11:18:14 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 11:18:14 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 11:18:14 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 11:18:14 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 11:18:14 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 11:18:14 DEBUG Log:31] Load map item option template thành công (251)
+[2026-01-01 11:18:14 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 11:18:14 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 11:18:14 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 11:18:14 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 11:18:14 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 11:18:14 DEBUG Log:31] Init map thành công!
+[2026-01-01 11:18:14 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 11:18:14 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 11:18:14 DEBUG Log:22] Tổng thời gian load database: 805(ms)
+[2026-01-01 11:18:14 DEBUG Log:22] Thread: 183
+[2026-01-01 11:26:08 DEBUG Log:31] Load part thành công (2042)
+[2026-01-01 11:26:08 DEBUG Log:31] Load map template thành công (163)
+[2026-01-01 11:26:08 DEBUG Log:31] Load skill thành công (4)
+[2026-01-01 11:26:08 DEBUG Log:31] Load head avatar thành công (351)
+[2026-01-01 11:26:08 DEBUG Log:31] Load flag bag thành công (112)
+[2026-01-01 11:26:08 DEBUG Log:31] Load cải trang thành công (361)
+[2026-01-01 11:26:08 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-01-01 11:26:08 DEBUG Log:31] Load task thành công (33)
+[2026-01-01 11:26:08 DEBUG Log:31] Load side task thành công (59)
+[2026-01-01 11:26:08 DEBUG Log:31] Load map item template thành công (2154)
+[2026-01-01 11:26:08 DEBUG Log:31] Load map item option template thành công (251)
+[2026-01-01 11:26:08 DEBUG Log:31] Load shop thành công (22)
+[2026-01-01 11:26:08 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-01-01 11:26:08 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-01-01 11:26:08 DEBUG Log:31] Load mob template thành công (84)
+[2026-01-01 11:26:08 DEBUG Log:31] Load npc template thành công (80)
+[2026-01-01 11:26:09 DEBUG Log:31] Init map thành công!
+[2026-01-01 11:26:09 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-01-01 11:26:09 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-01-01 11:26:09 DEBUG Log:22] Tổng thời gian load database: 857(ms)
+[2026-01-01 11:26:09 DEBUG Log:22] Thread: 183
+[2026-02-19 02:56:52 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 02:56:52 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 02:56:52 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 02:56:52 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 02:56:52 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 02:56:52 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 02:56:52 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 02:56:52 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 02:56:52 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 02:56:52 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 02:56:52 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 02:56:52 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 02:56:52 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 02:56:52 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 02:56:52 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 02:56:52 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 02:56:53 DEBUG Log:31] Init map thành công!
+[2026-02-19 02:56:53 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 02:56:53 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 02:56:53 DEBUG Log:22] Tổng thời gian load database: 1251(ms)
+[2026-02-19 02:56:53 DEBUG Log:22] Thread: 182
+[2026-02-19 03:11:08 ERROR Log:49] BEGIN MAINTENANCE...............................
+[2026-02-19 03:11:08 DEBUG Log:22] BEGIN KICK OUT SESSION...............................
+[2026-02-19 03:11:08 DEBUG Log:22] LEFT PLAYER: 1.........................
+[2026-02-19 03:11:08 DEBUG Log:22] BEGIN KICK OUT SESSION...............................
+[2026-02-19 03:11:08 DEBUG Log:22] LEFT PLAYER: 0.........................
+[2026-02-19 03:11:08 DEBUG Log:31] SUCCESSFULLY MAINTENANCE!...................................
+[2026-02-19 03:11:14 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 03:11:14 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 03:11:14 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 03:11:14 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 03:11:14 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 03:11:14 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 03:11:14 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 03:11:14 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 03:11:14 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 03:11:14 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 03:11:14 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 03:11:14 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 03:11:15 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 03:11:15 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 03:11:15 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 03:11:15 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 03:11:15 DEBUG Log:31] Init map thành công!
+[2026-02-19 03:11:15 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 03:11:15 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 03:11:15 DEBUG Log:22] Tổng thời gian load database: 1784(ms)
+[2026-02-19 03:11:15 DEBUG Log:22] Thread: 183
+[2026-02-19 03:12:33 DEBUG Log:22] BEGIN KICK OUT SESSION...............................
+[2026-02-19 03:12:33 DEBUG Log:22] LEFT PLAYER: 1.........................
+[2026-02-19 03:14:19 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 03:14:19 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 03:14:19 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 03:14:19 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 03:14:19 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 03:14:19 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 03:14:19 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 03:14:19 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 03:14:19 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 03:14:19 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 03:14:19 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 03:14:19 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 03:14:19 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 03:14:19 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 03:14:19 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 03:14:19 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 03:14:20 DEBUG Log:31] Init map thành công!
+[2026-02-19 03:14:20 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 03:14:20 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 03:14:20 DEBUG Log:22] Tổng thời gian load database: 1391(ms)
+[2026-02-19 03:14:20 DEBUG Log:22] Thread: 181
+[2026-02-19 05:09:24 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 05:09:24 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 05:09:24 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 05:09:24 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 05:09:24 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 05:09:24 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 05:09:24 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 05:09:24 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 05:09:24 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 05:09:25 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 05:09:25 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 05:09:25 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 05:09:25 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 05:09:25 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 05:09:25 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 05:09:25 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 05:09:25 DEBUG Log:31] Init map thành công!
+[2026-02-19 05:09:25 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 05:09:25 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 05:09:25 DEBUG Log:22] Tổng thời gian load database: 1256(ms)
+[2026-02-19 05:09:25 DEBUG Log:22] Thread: 181
+[2026-02-19 05:28:19 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 05:28:19 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 05:28:19 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 05:28:19 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 05:28:19 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 05:28:19 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 05:28:19 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 05:28:19 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 05:28:19 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 05:28:19 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 05:28:19 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 05:28:20 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 05:28:20 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 05:28:20 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 05:28:20 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 05:28:20 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 05:28:20 DEBUG Log:31] Init map thành công!
+[2026-02-19 05:28:20 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 05:28:20 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 05:28:20 DEBUG Log:22] Tổng thời gian load database: 1452(ms)
+[2026-02-19 05:28:20 DEBUG Log:22] Thread: 181
+[2026-02-19 05:38:21 ERROR Log:57] nro.jdbc.daos.PlayerDAO: Table 'bao.account' doesn't exist
+java.sql.SQLSyntaxErrorException: Table 'bao.account' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at nro.manager.TopManager.loadTopNangDong(TopManager.java:181)
+	at nro.server.ServerManager.lambda$8(ServerManager.java:337)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026-02-19 05:52:07 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 05:52:07 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 05:52:07 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 05:52:07 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 05:52:07 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 05:52:07 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 05:52:07 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 05:52:07 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 05:52:07 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 05:52:07 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 05:52:07 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 05:52:07 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 05:52:07 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 05:52:07 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 05:52:07 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 05:52:07 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 05:52:08 DEBUG Log:31] Init map thành công!
+[2026-02-19 05:52:08 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 05:52:08 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 05:52:08 DEBUG Log:22] Tổng thời gian load database: 1381(ms)
+[2026-02-19 05:52:08 DEBUG Log:22] Thread: 181
+[2026-02-19 06:01:00 ERROR Log:49] BEGIN MAINTENANCE...............................
+[2026-02-19 06:01:00 DEBUG Log:22] BEGIN KICK OUT SESSION...............................
+[2026-02-19 06:01:00 DEBUG Log:22] LEFT PLAYER: 1.........................
+[2026-02-19 06:01:00 DEBUG Log:22] BEGIN KICK OUT SESSION...............................
+[2026-02-19 06:01:00 DEBUG Log:22] LEFT PLAYER: 0.........................
+[2026-02-19 06:01:00 DEBUG Log:31] SUCCESSFULLY MAINTENANCE!...................................
+[2026-02-19 06:01:04 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 06:01:04 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 06:01:04 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 06:01:05 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 06:01:05 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 06:01:05 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 06:01:05 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 06:01:05 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 06:01:05 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 06:01:05 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 06:01:05 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 06:01:05 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 06:01:05 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 06:01:05 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 06:01:05 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 06:01:05 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 06:01:05 DEBUG Log:31] Init map thành công!
+[2026-02-19 06:01:05 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 06:01:05 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 06:01:05 DEBUG Log:22] Tổng thời gian load database: 1271(ms)
+[2026-02-19 06:01:05 DEBUG Log:22] Thread: 180
+[2026-02-19 06:22:36 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 06:22:36 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 06:22:36 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 06:22:36 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 06:22:36 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 06:22:36 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 06:22:36 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 06:22:36 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 06:22:36 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 06:22:36 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 06:22:36 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 06:22:36 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 06:22:36 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 06:22:36 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 06:22:36 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 06:22:36 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 06:22:37 DEBUG Log:31] Init map thành công!
+[2026-02-19 06:22:37 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 06:22:37 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 06:22:37 DEBUG Log:22] Tổng thời gian load database: 1395(ms)
+[2026-02-19 06:22:37 DEBUG Log:22] Thread: 181
+[2026-02-19 07:07:37 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 07:07:37 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 07:07:37 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 07:07:37 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 07:07:37 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 07:07:37 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 07:07:37 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 07:07:37 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 07:07:37 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 07:07:37 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 07:07:37 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 07:07:38 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 07:07:38 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 07:07:38 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 07:07:38 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 07:07:38 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 07:07:38 DEBUG Log:31] Init map thành công!
+[2026-02-19 07:07:38 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 07:07:38 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 07:07:38 DEBUG Log:22] Tổng thời gian load database: 1466(ms)
+[2026-02-19 07:07:38 DEBUG Log:22] Thread: 182
+[2026-02-19 07:10:44 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 07:10:44 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 07:10:44 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 07:10:44 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 07:10:44 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 07:10:44 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 07:10:44 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 07:10:44 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 07:10:44 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 07:10:44 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 07:10:44 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 07:10:45 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 07:10:45 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 07:10:45 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 07:10:45 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 07:10:45 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 07:10:46 DEBUG Log:31] Init map thành công!
+[2026-02-19 07:10:46 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 07:10:46 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 07:10:46 DEBUG Log:22] Tổng thời gian load database: 2533(ms)
+[2026-02-19 07:10:46 DEBUG Log:22] Thread: 181
+[2026-02-19 07:17:34 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 07:17:34 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 07:17:34 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 07:17:34 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 07:17:34 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 07:17:34 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 07:17:34 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 07:17:34 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 07:17:34 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 07:17:34 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 07:17:34 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 07:17:34 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 07:17:34 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 07:17:34 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 07:17:34 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 07:17:34 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 07:17:35 DEBUG Log:31] Init map thành công!
+[2026-02-19 07:17:35 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 07:17:35 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 07:17:35 DEBUG Log:22] Tổng thời gian load database: 1449(ms)
+[2026-02-19 07:17:35 DEBUG Log:22] Thread: 183
+[2026-02-19 07:18:35 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 07:18:35 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 07:18:35 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 07:18:35 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 07:18:35 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 07:18:35 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 07:18:35 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 07:18:35 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 07:18:35 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 07:18:35 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 07:18:35 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 07:18:35 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 07:18:35 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 07:18:35 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 07:18:35 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 07:18:35 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 07:18:36 DEBUG Log:31] Init map thành công!
+[2026-02-19 07:18:36 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 07:18:36 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 07:18:36 DEBUG Log:22] Tổng thời gian load database: 1349(ms)
+[2026-02-19 07:18:36 DEBUG Log:22] Thread: 182
+[2026-02-19 07:26:59 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 07:26:59 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 07:26:59 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 07:26:59 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 07:26:59 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 07:26:59 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 07:26:59 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 07:26:59 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 07:27:00 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 07:27:00 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 07:27:00 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 07:27:00 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 07:27:00 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 07:27:00 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 07:27:00 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 07:27:00 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 07:27:00 DEBUG Log:31] Init map thành công!
+[2026-02-19 07:27:00 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 07:27:00 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 07:27:00 DEBUG Log:22] Tổng thời gian load database: 1442(ms)
+[2026-02-19 07:27:01 DEBUG Log:22] Thread: 183
+[2026-02-19 08:46:16 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 08:46:16 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 08:46:16 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 08:46:16 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 08:46:16 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 08:46:16 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 08:46:16 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 08:46:16 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 08:46:16 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 08:46:16 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 08:46:16 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 08:46:17 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 08:46:17 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 08:46:17 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 08:46:17 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 08:46:17 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 08:46:18 DEBUG Log:31] Init map thành công!
+[2026-02-19 08:46:18 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 08:46:18 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 08:46:18 DEBUG Log:22] Tổng thời gian load database: 3056(ms)
+[2026-02-19 08:46:18 DEBUG Log:22] Thread: 182
+[2026-02-19 08:54:22 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 08:54:22 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 08:54:22 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 08:54:22 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 08:54:22 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 08:54:22 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 08:54:22 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 08:54:22 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 08:54:22 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 08:54:22 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 08:54:22 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 08:54:22 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 08:54:22 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 08:54:23 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 08:54:23 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 08:54:23 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 08:54:23 DEBUG Log:31] Init map thành công!
+[2026-02-19 08:54:23 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 08:54:23 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 08:54:23 DEBUG Log:22] Tổng thời gian load database: 1772(ms)
+[2026-02-19 08:54:23 DEBUG Log:22] Thread: 183
+[2026-02-19 08:55:37 ERROR Controller:550] Err controller message command: 44
+java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because the return value of "java.lang.Integer.getInteger(String)" is null
+	at nro.services.Service.chat(Service.java:586)
+	at nro.server.Controller.onMessage(Controller.java:456)
+	at nro.server.io.MessageCollector.run(MessageCollector.java:39)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026-02-19 09:00:23 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 09:00:23 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 09:00:23 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 09:00:23 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 09:00:23 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 09:00:23 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 09:00:23 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 09:00:23 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 09:00:23 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 09:00:23 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 09:00:23 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 09:00:24 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 09:00:24 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 09:00:24 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 09:00:24 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 09:00:24 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 09:00:24 DEBUG Log:31] Init map thành công!
+[2026-02-19 09:00:24 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 09:00:24 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 09:00:24 DEBUG Log:22] Tổng thời gian load database: 1621(ms)
+[2026-02-19 09:00:24 DEBUG Log:22] Thread: 182
+[2026-02-19 09:04:47 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 09:04:47 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 09:04:47 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 09:04:47 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 09:04:47 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 09:04:47 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 09:04:47 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 09:04:47 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 09:04:47 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 09:04:47 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 09:04:47 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 09:04:48 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 09:04:48 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 09:04:48 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 09:04:48 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 09:04:48 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 09:04:48 DEBUG Log:31] Init map thành công!
+[2026-02-19 09:04:48 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 09:04:48 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 09:04:48 DEBUG Log:22] Tổng thời gian load database: 1677(ms)
+[2026-02-19 09:04:48 DEBUG Log:22] Thread: 183
+[2026-02-19 09:20:27 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 09:20:27 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 09:20:27 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 09:20:27 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 09:20:27 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 09:20:27 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 09:20:27 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 09:20:27 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 09:20:27 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 09:20:27 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 09:20:27 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 09:20:28 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 09:20:28 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 09:20:28 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 09:20:28 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 09:20:28 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 09:20:28 DEBUG Log:31] Init map thành công!
+[2026-02-19 09:20:28 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 09:20:28 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 09:20:28 DEBUG Log:22] Tổng thời gian load database: 1603(ms)
+[2026-02-19 09:20:28 DEBUG Log:22] Thread: 182
+[2026-02-19 09:26:47 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 09:26:47 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 09:26:47 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 09:26:47 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 09:26:47 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 09:26:47 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 09:26:47 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 09:26:47 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 09:26:47 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 09:26:47 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 09:26:47 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 09:26:48 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 09:26:48 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 09:26:48 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 09:26:48 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 09:26:48 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 09:26:48 DEBUG Log:31] Init map thành công!
+[2026-02-19 09:26:48 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 09:26:48 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 09:26:49 DEBUG Log:22] Tổng thời gian load database: 1711(ms)
+[2026-02-19 09:26:49 DEBUG Log:22] Thread: 183
+[2026-02-19 09:40:55 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 09:40:55 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 09:40:55 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 09:40:55 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 09:40:55 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 09:40:55 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 09:40:55 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 09:40:55 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 09:40:55 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 09:40:55 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 09:40:55 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 09:40:55 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 09:40:55 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 09:40:55 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 09:40:55 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 09:40:55 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 09:40:56 DEBUG Log:31] Init map thành công!
+[2026-02-19 09:40:56 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 09:40:56 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 09:40:56 DEBUG Log:22] Tổng thời gian load database: 1558(ms)
+[2026-02-19 09:40:56 DEBUG Log:22] Thread: 183
+[2026-02-19 11:27:26 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 11:27:26 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 11:27:26 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 11:27:26 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 11:27:26 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 11:27:26 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 11:27:26 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 11:27:26 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 11:27:26 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 11:27:26 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 11:27:26 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 11:27:27 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 11:27:27 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 11:27:27 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 11:27:27 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 11:27:27 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 11:27:27 DEBUG Log:31] Init map thành công!
+[2026-02-19 11:27:27 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 11:27:27 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 11:27:27 DEBUG Log:22] Tổng thời gian load database: 1132(ms)
+[2026-02-19 11:27:27 DEBUG Log:22] Thread: 181
+[2026-02-19 11:30:50 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 11:30:51 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 11:30:51 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 11:30:51 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 11:30:51 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 11:30:51 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 11:30:51 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 11:30:51 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 11:30:51 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 11:30:51 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 11:30:51 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 11:30:51 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 11:30:51 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 11:30:51 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 11:30:51 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 11:30:51 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 11:30:52 DEBUG Log:31] Init map thành công!
+[2026-02-19 11:30:52 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 11:30:52 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 11:30:52 DEBUG Log:22] Tổng thời gian load database: 1593(ms)
+[2026-02-19 11:30:52 DEBUG Log:22] Thread: 181
+[2026-02-19 11:37:53 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 11:37:53 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 11:37:53 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 11:37:53 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 11:37:53 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 11:37:53 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 11:37:53 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 11:37:53 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 11:37:53 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 11:37:53 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 11:37:53 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 11:37:54 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 11:37:54 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 11:37:54 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 11:37:54 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 11:37:54 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 11:37:54 DEBUG Log:31] Init map thành công!
+[2026-02-19 11:37:54 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 11:37:54 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 11:37:54 DEBUG Log:22] Tổng thời gian load database: 1443(ms)
+[2026-02-19 11:37:55 DEBUG Log:22] Thread: 183
+[2026-02-19 11:45:47 DEBUG Log:31] Load part thành công (2042)
+[2026-02-19 11:45:47 DEBUG Log:31] Load map template thành công (163)
+[2026-02-19 11:45:47 DEBUG Log:31] Load skill thành công (4)
+[2026-02-19 11:45:47 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-19 11:45:47 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-19 11:45:47 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-19 11:45:47 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-19 11:45:47 DEBUG Log:31] Load task thành công (33)
+[2026-02-19 11:45:47 DEBUG Log:31] Load side task thành công (59)
+[2026-02-19 11:45:47 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-19 11:45:47 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-19 11:45:48 DEBUG Log:31] Load shop thành công (22)
+[2026-02-19 11:45:48 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-19 11:45:48 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-19 11:45:48 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-19 11:45:48 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-19 11:45:48 DEBUG Log:31] Init map thành công!
+[2026-02-19 11:45:48 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-19 11:45:48 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-19 11:45:48 DEBUG Log:22] Tổng thời gian load database: 1400(ms)
+[2026-02-19 11:45:48 DEBUG Log:22] Thread: 181
+[2026-02-21 06:01:07 DEBUG Log:31] Load part thành công (2042)
+[2026-02-21 06:01:07 DEBUG Log:31] Load map template thành công (163)
+[2026-02-21 06:01:07 DEBUG Log:31] Load skill thành công (4)
+[2026-02-21 06:01:07 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-21 06:01:07 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-21 06:01:07 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-21 06:01:07 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-21 06:01:07 DEBUG Log:31] Load task thành công (33)
+[2026-02-21 06:01:07 DEBUG Log:31] Load side task thành công (59)
+[2026-02-21 06:01:07 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-21 06:01:07 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-21 06:01:07 DEBUG Log:31] Load shop thành công (22)
+[2026-02-21 06:01:07 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-21 06:01:07 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-21 06:01:07 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-21 06:01:07 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-21 06:01:08 DEBUG Log:31] Init map thành công!
+[2026-02-21 06:01:08 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-21 06:01:08 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-21 06:01:08 DEBUG Log:22] Tổng thời gian load database: 1338(ms)
+[2026-02-21 06:01:08 DEBUG Log:22] Thread: 181
+[2026-02-21 06:06:52 DEBUG Log:31] Load part thành công (2042)
+[2026-02-21 06:06:52 DEBUG Log:31] Load map template thành công (163)
+[2026-02-21 06:06:53 DEBUG Log:31] Load skill thành công (4)
+[2026-02-21 06:06:53 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-21 06:06:53 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-21 06:06:53 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-21 06:06:53 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-21 06:06:53 DEBUG Log:31] Load task thành công (33)
+[2026-02-21 06:06:53 DEBUG Log:31] Load side task thành công (59)
+[2026-02-21 06:06:53 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-21 06:06:53 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-21 06:06:54 DEBUG Log:31] Load shop thành công (22)
+[2026-02-21 06:06:54 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-21 06:06:54 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-21 06:06:54 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-21 06:06:54 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-21 06:06:55 DEBUG Log:31] Init map thành công!
+[2026-02-21 06:06:55 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-21 06:06:55 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-21 06:06:55 DEBUG Log:22] Tổng thời gian load database: 4024(ms)
+[2026-02-21 06:06:55 DEBUG Log:22] Thread: 180
+[2026-02-21 06:13:22 DEBUG Log:31] Load part thành công (2042)
+[2026-02-21 06:13:22 DEBUG Log:31] Load map template thành công (163)
+[2026-02-21 06:13:22 DEBUG Log:31] Load skill thành công (4)
+[2026-02-21 06:13:22 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-21 06:13:22 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-21 06:13:22 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-21 06:13:22 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-21 06:13:22 DEBUG Log:31] Load task thành công (33)
+[2026-02-21 06:13:22 DEBUG Log:31] Load side task thành công (59)
+[2026-02-21 06:13:22 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-21 06:13:22 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-21 06:13:23 DEBUG Log:31] Load shop thành công (22)
+[2026-02-21 06:13:23 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-21 06:13:23 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-21 06:13:23 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-21 06:13:23 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-21 06:13:23 DEBUG Log:31] Init map thành công!
+[2026-02-21 06:13:23 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-21 06:13:23 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-21 06:13:23 DEBUG Log:22] Tổng thời gian load database: 1519(ms)
+[2026-02-21 06:13:23 DEBUG Log:22] Thread: 182
+[2026-02-21 06:58:24 DEBUG Log:31] Load part thành công (2042)
+[2026-02-21 06:58:24 DEBUG Log:31] Load map template thành công (163)
+[2026-02-21 06:58:24 DEBUG Log:31] Load skill thành công (4)
+[2026-02-21 06:58:24 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-21 06:58:24 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-21 06:58:24 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-21 06:58:24 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-21 06:58:24 DEBUG Log:31] Load task thành công (33)
+[2026-02-21 06:58:24 DEBUG Log:31] Load side task thành công (59)
+[2026-02-21 06:58:24 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-21 06:58:24 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-21 06:58:24 DEBUG Log:31] Load shop thành công (22)
+[2026-02-21 06:58:24 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-21 06:58:24 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-21 06:58:24 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-21 06:58:24 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-21 06:58:25 DEBUG Log:31] Init map thành công!
+[2026-02-21 06:58:25 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-21 06:58:25 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-21 06:58:25 DEBUG Log:22] Tổng thời gian load database: 1443(ms)
+[2026-02-21 06:58:25 DEBUG Log:22] Thread: 181
+[2026-02-21 07:03:58 DEBUG Log:31] Load part thành công (2042)
+[2026-02-21 07:03:58 DEBUG Log:31] Load map template thành công (163)
+[2026-02-21 07:03:58 DEBUG Log:31] Load skill thành công (4)
+[2026-02-21 07:03:58 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-21 07:03:58 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-21 07:03:58 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-21 07:03:58 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-21 07:03:58 DEBUG Log:31] Load task thành công (33)
+[2026-02-21 07:03:58 DEBUG Log:31] Load side task thành công (59)
+[2026-02-21 07:03:58 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-21 07:03:58 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-21 07:03:58 DEBUG Log:31] Load shop thành công (22)
+[2026-02-21 07:03:58 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-21 07:03:58 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-21 07:03:58 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-21 07:03:58 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-21 07:03:59 DEBUG Log:31] Init map thành công!
+[2026-02-21 07:03:59 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-21 07:03:59 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-21 07:03:59 DEBUG Log:22] Tổng thời gian load database: 1403(ms)
+[2026-02-21 07:03:59 DEBUG Log:22] Thread: 182
+[2026-02-21 07:13:59 ERROR Log:57] nro.jdbc.daos.PlayerDAO: Table 'bao.player' doesn't exist in engine
+java.sql.SQLSyntaxErrorException: Table 'bao.player' doesn't exist in engine
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at nro.manager.TopManager.loadTopNangDong(TopManager.java:181)
+	at nro.server.ServerManager.lambda$8(ServerManager.java:337)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026-02-21 07:23:59 ERROR Log:57] nro.jdbc.daos.PlayerDAO: Tablespace has been discarded for table `player`
+java.sql.SQLException: Tablespace has been discarded for table `player`
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:129)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:972)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at nro.manager.TopManager.loadTopNangDong(TopManager.java:181)
+	at nro.server.ServerManager.lambda$8(ServerManager.java:337)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026-02-21 07:32:59 DEBUG Log:31] Load part thành công (2042)
+[2026-02-21 07:32:59 DEBUG Log:31] Load map template thành công (163)
+[2026-02-21 07:32:59 DEBUG Log:31] Load skill thành công (4)
+[2026-02-21 07:32:59 DEBUG Log:31] Load head avatar thành công (351)
+[2026-02-21 07:32:59 DEBUG Log:31] Load flag bag thành công (112)
+[2026-02-21 07:32:59 DEBUG Log:31] Load cải trang thành công (361)
+[2026-02-21 07:32:59 DEBUG Log:31] Load intrinsic thành công (26)
+[2026-02-21 07:32:59 DEBUG Log:31] Load task thành công (33)
+[2026-02-21 07:32:59 DEBUG Log:31] Load side task thành công (59)
+[2026-02-21 07:32:59 DEBUG Log:31] Load map item template thành công (2154)
+[2026-02-21 07:32:59 DEBUG Log:31] Load map item option template thành công (251)
+[2026-02-21 07:32:59 DEBUG Log:31] Load shop thành công (22)
+[2026-02-21 07:32:59 DEBUG Log:31] Load reward lucky round thành công! 79.25999999999999
+[2026-02-21 07:32:59 DEBUG Log:31] Load reward lucky round thành công (82)
+[2026-02-21 07:32:59 DEBUG Log:31] Load mob template thành công (84)
+[2026-02-21 07:32:59 DEBUG Log:31] Load npc template thành công (80)
+[2026-02-21 07:33:00 DEBUG Log:31] Init map thành công!
+[2026-02-21 07:33:00 DEBUG Log:31] Thông báo tải dữ liệu images by name thành công (113)
+[2026-02-21 07:33:00 DEBUG Log:31] Load clan thành công (0), clan next id: 0
+[2026-02-21 07:33:00 DEBUG Log:22] Tổng thời gian load database: 1454(ms)
+[2026-02-21 07:33:00 DEBUG Log:22] Thread: 182
